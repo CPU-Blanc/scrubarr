@@ -1,4 +1,4 @@
-FROM rust:1.99.0-alpine AS builder
+FROM rust:1.100.0-alpine AS builder
 WORKDIR /usr/src/scrubarr
 COPY . .
 RUN cargo add openssl --features vendored
